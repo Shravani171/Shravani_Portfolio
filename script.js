@@ -50,11 +50,10 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 // =========================
 
 const text = [
-    "Web Developer",
-    "Frontend Developer",
-    "Full Stack Learner",
-    "Problem Solver",
-    "Tech Enthusiast"
+    "AWS Cloud Engineer",
+    "Cloud Enthusiast",
+    "Data Analytics Learner",
+    "Problem Solver"
 ];
 
 let index = 0;
